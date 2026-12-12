@@ -1,0 +1,56 @@
+Only One Bullet  /  By Team 404 Errors                           WINDOWS 64   v18
+Extract the entire archive and open LastLight.exe.
+Space, Enter or Esc skips the opening.
+Use the Windows maximize button or F11 to toggle fullscreen.
+Press Enter on the results screen to return to the menu.
+
+Select a hunter or survivor and press Play Solo for a 5 second countdown.
+Your four teammates or opponents are controlled by the game.
+Tab switches your testing role. Esc returns to the solo menu.
+
+TEAM MAP
+M toggles the survivor map. The match continues while it is open. Your number
+is green. Allies are numbered, red means down. Find gold goals, blue chests.
+The hunter has no team map. Jumps do not bypass barriers.
+
+THE LAST FLAME
+Choose 3, 5, 10 or 15 minutes before play. Default 5. Online, the host
+chooses for everyone. The shared clock continues through evacuation. Each final survivor death
+costs 20 seconds. Zero means everyone loses. Three escapes or defeating
+the hunter wins for survivors. When nobody is standing, resolve the round immediately using prior escapes.
+Zero or one escape means the hunter wins, two draw, three win for survivors.
+1   Press E at the lantern in the west.
+2   Bring it to the altar. Press E and stay still for 5 seconds. Q cancels.
+3   Find the three relics. Each teammate can carry one at a time.
+4   Deliver each to the altar with E. Take turns placing them.
+5   Use E at both braziers simultaneously with a teammate. A last survivor
+    can use one alone. Wait for the north gate to open and press E there.
+
+MOVE   WASD. Shift walks. Mouse looks around. Left Alt toggles cursor.
+B changes view. M opens or closes the survivor team map. N mutes. Space or J jumps. Q cancels an interaction.
+SURVIVORS   Hold G beside an unopened chest for a melee tool and kit.
+Axe in the southwest, hammer east, dagger northwest, sword north.
+Four single-use chests. LMB or F in reach with clear line of sight. HIT confirms damage. H uses the kit.
+Each full red heart represents 10 HP.
+If down, crawl to an ally. They press E near you and stay still to revive.
+Hunter uses mouse to aim, left click to fire, right click for a left-hand punch, E to recover (R also works). The first down by either attack unlocks the magnet.
+The punch costs no shot, deals 25 HP and resets in 1.2 seconds.
+A fully red character and a name tag mark the carrier for the hunter.
+A standing survivor drops the round after 8 seconds. A downed carrier keeps
+it until recovery, revival or elimination. Press E once and stay still to recall.
+Body recovery takes 10 seconds manually or 2.5 seconds with the magnet.
+Hammer 32 HP / Axe 28 / Sword 24 / Dagger 16. Lighter tools reset faster.
+Watch the status at the bottom left. The hunter has only one shot at a time.
+
+PRIVATE ROOM | 3 TO 5 PEOPLE
+Everyone uses V18. Manual character selection applies to solo only.
+One player selects the duration and CREATE ROOM. Share the six-character code privately.
+Others enter the same code and click JOIN ROOM.
+Only the room owner can press E to start once 3, 4 or 5 players have joined.
+The game draws one human hunter and assigns unique characters.
+Any empty seats become survivor bots. Check your role during the countdown.
+ESC leaves the lobby. Keep the host game open and in focus. The code expires
+when the host closes the room. Start a new room for a new round.
+F8 replays the intro from the main menu. N toggles sound.
+
+Asset documentation and third-party notices are in Credits.

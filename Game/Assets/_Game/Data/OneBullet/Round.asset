@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce189dfef2be4bc988e9dc0e42554429, type: 3}
+  m_Name: Round
+  m_EditorClassIdentifier: Assembly-CSharp::OneBullet.RoundDefinition
+  survivors: 4
+  killers: 1
+  ammunitionCount: 1
+  downsToUnlockMagnet: 1
+  groundManualSeconds: {x: 2, y: 2}
+  wallManualSeconds: {x: 5, y: 5}
+  bodyManualSeconds: {x: 10, y: 10}
+  groundMagnetSeconds: {x: 1, y: 1}
+  wallMagnetSeconds: {x: 1, y: 1}
+  bodyMagnetSeconds: {x: 2, y: 3}
+  survivorsCanInterruptManualRecovery: 1
+  internetRequired: 1
+  browserRequired: 1
+  characters:
+  - {fileID: 11400000, guid: ec56b458e0c03cf41b43c0325071b7eb, type: 2}
+  - {fileID: 11400000, guid: 3453f21d82693a040ad4d79901d0d469, type: 2}
+  - {fileID: 11400000, guid: a1495a5a359f2fe4fb870c9baab8e7c6, type: 2}
+  - {fileID: 11400000, guid: c885b1775151fa147a131bdc414888d1, type: 2}
+  - {fileID: 11400000, guid: b91124b4044d18a4e94bfd16e797cefd, type: 2}
+  - {fileID: 11400000, guid: 987202e013064a7499ffd44b5c2435cb, type: 2}
+  - {fileID: 11400000, guid: 4146a512cc6832841a58d4225b449fe0, type: 2}
+  - {fileID: 11400000, guid: 29d8d8bac221e414cbbc1a0074b0bbc2, type: 2}
+  unresolvedRules: Win condition, damage, revive/bleed-out, magnet range, interruption
+    rules and duration-range selection remain undecided.

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34405c2159d944ac86063154a230c21a, type: 3}
+  m_Name: grim
+  m_EditorClassIdentifier: Assembly-CSharp::OneBullet.CharacterDefinition
+  characterId: grim
+  displayName: "\u063A\u0631\u064A\u0645"
+  role: 1
+  optional: 1
+  maxHealth: 350
+  moveSpeed: 6.8
+  activeName: "\u0635\u0631\u062E\u0629"
+  cooldownSeconds: 50
+  durationSeconds: 4
+  radiusMeters: 15
+  distanceMeters: 0
+  speedBonusFraction: 0
+  slowFraction: 0.3
+  stunSeconds: 0
+  healAmount: 0
+  detectionRadiusMeters: 0
+  rescueRateBonusFraction: 0
+  objectiveRateBonusFraction: 0
+  healingBonusFraction: 0
+  startingMedkits: 0
+  alternativeDoorLockSeconds: 0
+  passiveDescription: "\u0635\u0631\u062E\u0629 \u0628\u0634\u0631\u064A\u0629 \u063A\u064A\u0631
+    \u0645\u0648\u0644\u062F\u0629\u061B \u062A\u0634\u0648\u0647 \u0634\u0627\u0634\u0629
+    \u0627\u0644\u0645\u0635\u0627\u0628\u064A\u0646"
+  weaknessDescription: "\u0623\u0628\u0637\u0623 \u0642\u0627\u062A\u0644"
+  unresolvedRules:
+  assetSourceUrl: https://assetstore.unity.com/packages/3d/characters/creatures/morbid-creatures-mutant-1-289874

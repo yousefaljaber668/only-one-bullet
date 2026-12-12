@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b343b441276ad1849ba9b1abf0ebed56, type: 3}
+  m_Name: Match
+  m_EditorClassIdentifier: Assembly-CSharp::OneBullet.MatchSettings
+  round: {fileID: 11400000, guid: d0fbd7b2d74774f44a50ca33f2aa20c0, type: 2}
+  bulletDamage: 100
+  bulletRange: 24
+  hitRadius: 0.65
+  meleeDamage: 10
+  meleeRange: 1.6
+  meleeCooldown: 1.8
+  interactionRange: 2
+  bleedSeconds: 90
+  reviveSeconds: 8
+  reviveHealth: 30
+  missionSeconds: 720
+  gateSeconds: 45
+  escapeSeconds: 120
+  leverSeconds: 8
+  countdownSeconds: 10
+  killerDelaySeconds: 15
+  partPositions:
+  - {x: -6, y: 1, z: -6}
+  - {x: 0, y: 1, z: -6}
+  - {x: 6, y: 1, z: -6}
+  generatorPosition: {x: 6, y: 1, z: 5}
+  circuitPosition: {x: 3, y: 1, z: 5}
+  cardPosition: {x: -3, y: 1, z: 5}
+  cardPanelPosition: {x: 0, y: 1, z: 7}
+  leverPositions:
+  - {x: -2, y: 1, z: 8}
+  - {x: 2, y: 1, z: 8}
+  exitPosition: {x: 0, y: 1, z: 9}
+  emergencyPosition: {x: -8, y: 1, z: 5}
+  circuitTargetMask: 5
+  emergencyDelaySeconds: 60

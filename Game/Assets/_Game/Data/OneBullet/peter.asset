@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34405c2159d944ac86063154a230c21a, type: 3}
+  m_Name: peter
+  m_EditorClassIdentifier: Assembly-CSharp::OneBullet.CharacterDefinition
+  characterId: peter
+  displayName: "\u0628\u064A\u062A\u0631"
+  role: 0
+  optional: 0
+  maxHealth: 90
+  moveSpeed: 5.4
+  activeName: "\u0627\u062E\u062A\u0631\u0627\u0642"
+  cooldownSeconds: 60
+  durationSeconds: 5
+  radiusMeters: 0
+  distanceMeters: 0
+  speedBonusFraction: 0
+  slowFraction: 0
+  stunSeconds: 0
+  healAmount: 0
+  detectionRadiusMeters: 0
+  rescueRateBonusFraction: 0
+  objectiveRateBonusFraction: 0.3
+  healingBonusFraction: 0
+  startingMedkits: 0
+  alternativeDoorLockSeconds: 8
+  passiveDescription: "\u062D\u0644 \u0623\u0644\u063A\u0627\u0632 \u0648\u0645\u0647\u0645\u0627\u062A
+    \u0623\u0633\u0631\u0639 \u0628\u064030%\u061B \u0631\u0624\u064A\u0629 \u0627\u0644\u0642\u0627\u062A\u0644
+    \u0648\u0627\u0644\u0637\u0644\u0642\u0629 \u062E\u0644\u0641 \u0627\u0644\u062C\u062F\u0631\u0627\u0646
+    \u0623\u0648 \u0642\u0641\u0644 \u0628\u0627\u0628"
+  weaknessDescription: "\u0635\u062D\u0629 \u0642\u0644\u064A\u0644\u0629"
+  unresolvedRules: "\u0627\u062E\u062A\u064A\u0627\u0631 \u0646\u0645\u0637 \u0627\u0644\u0627\u062E\u062A\u0631\u0627\u0642\u061B
+    \u0645\u062F\u0649 \u0627\u0644\u0631\u0624\u064A\u0629\u061B \u062A\u0641\u0633\u064A\u0631
+    \u0633\u0631\u0639\u0629 \u0627\u0644\u0645\u0647\u0645\u0627\u062A"
+  assetSourceUrl: https://www.cgtrader.com/items/7955638/download-page

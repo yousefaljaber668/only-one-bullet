@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34405c2159d944ac86063154a230c21a, type: 3}
+  m_Name: jimmy
+  m_EditorClassIdentifier: Assembly-CSharp::OneBullet.CharacterDefinition
+  characterId: jimmy
+  displayName: "\u062C\u064A\u0645\u064A"
+  role: 0
+  optional: 0
+  maxHealth: 90
+  moveSpeed: 6.3
+  activeName: "\u0647\u0631\u0648\u0628"
+  cooldownSeconds: 40
+  durationSeconds: 4
+  radiusMeters: 0
+  distanceMeters: 0
+  speedBonusFraction: 0.4
+  slowFraction: 0
+  stunSeconds: 0
+  healAmount: 0
+  detectionRadiusMeters: 20
+  rescueRateBonusFraction: 0
+  objectiveRateBonusFraction: 0
+  healingBonusFraction: 0
+  startingMedkits: 0
+  alternativeDoorLockSeconds: 0
+  passiveDescription: "\u064A\u062D\u0633 \u0628\u0627\u0644\u0642\u0627\u062A\u0644
+    \u0628\u0635\u0648\u062A \u062A\u0646\u0641\u0633 \u062B\u0642\u064A\u0644 \u062F\u0648\u0646
+    \u0645\u0648\u0633\u064A\u0642\u0649\u061B \u062E\u0637\u0648\u0627\u062A \u0635\u0627\u0645\u062A\u0629
+    \u0623\u062B\u0646\u0627\u0621 \u0627\u0644\u0647\u0631\u0648\u0628"
+  weaknessDescription: "\u064A\u0628\u0643\u064A \u0642\u0631\u0628 \u0627\u0644\u0642\u0627\u062A\u0644
+    \u0641\u064A\u0643\u0634\u0641 \u0645\u0643\u0627\u0646\u0647"
+  unresolvedRules: "\u0645\u062F\u0649 \u0633\u0645\u0627\u0639 \u0627\u0644\u0628\u0643\u0627\u0621
+    \u0648\u062A\u0641\u0627\u0639\u0644\u0647 \u0645\u0639 \u0627\u0644\u0635\u0645\u062A"
+  assetSourceUrl: https://www.cgtrader.com/free-3d-models/character/man/lacero
