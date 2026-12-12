@@ -8,13 +8,19 @@ Four survivors have a lantern to recover, three relics to deliver and a gate to 
 
 ## Play
 
-Download the Web ZIP from Releases. Extract it, serve the folder with a local HTTP server such as `python -m http.server 8000 --bind 127.0.0.1`, and open [the local game](http://127.0.0.1:8000) in a desktop browser with WebGL 2. Select **Start Game**.
+Download the [V18 Web ZIP](https://github.com/yousefaljaber668/only-one-bullet/releases/download/v18/Only-One-Bullet-V18-Public-Web.zip). Extract it, serve the folder with a local HTTP server such as `python -m http.server 8000 --bind 127.0.0.1`, and open [the local game](http://127.0.0.1:8000) in a desktop browser with WebGL 2. Select **Start Game**.
 
 - **Solo** lets you pick a character and play with four bots.
 - **Private rooms** accept 3 to 5 people. Choose a duration, create a room, and share its temporary code privately. Friends enter the same code and select **Join Room**. The host presses **E** when ready and keeps the tab active.
 - The host game draws one human hunter and assigns distinct characters. Bots fill the remaining survivor slots.
 
 [Controls](docs/Controls.txt) · [Credits](docs/Credits.txt)
+
+## Team 404 Errors
+
+- **[Yousef](https://github.com/yousefaljaber668)** — Game development and programming
+- **Abdullah** — Character design
+- **Milad** — Documentation support
 
 ## Source
 
